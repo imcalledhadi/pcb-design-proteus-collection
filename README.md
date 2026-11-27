@@ -2,6 +2,10 @@
 
 A collection of **custom-designed, etched, and hand-soldered PCBs** created in **Proteus**, covering display drivers, linear voltage regulation, and IR sensor signal conditioning.
 
+## 🛠️ Software Version
+
+- **Proteus Design Suite:** **`8.13+`** (`.pdsprj` `RELEASE="813"`, `FILEVER="830"` — requires Proteus 8.13 or newer to open `.pdsprj` files)
+
 ## 📦 Included Projects
 
 1. **7-Segment Display Driver PCB** (`7-segment-display/`)
