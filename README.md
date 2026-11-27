@@ -4,7 +4,7 @@ A collection of **custom-designed, etched, and hand-soldered PCBs** created in *
 
 ## 🛠️ Software Version
 
-- **Proteus Design Suite:** **`8.13+`** (`.pdsprj` `RELEASE="813"`, `FILEVER="830"` — requires Proteus 8.13 or newer to open `.pdsprj` files)
+- **Proteus Design Suite:** **`8.13+`** (`.pdsprj` `RELEASE="813"`, `FILEVER="830"` - requires Proteus 8.13 or newer to open `.pdsprj` files)
 
 ## 📦 Included Projects
 
@@ -17,4 +17,4 @@ A collection of **custom-designed, etched, and hand-soldered PCBs** created in *
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
