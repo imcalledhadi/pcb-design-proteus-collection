@@ -11,7 +11,7 @@ A collection of **custom-designed, etched, and hand-soldered PCBs** created in *
 1. **7-Segment Display Driver PCB** (`7-segment-display/`)
    - Proteus schematic & PCB layout (`7-Segment Display.pdsprj`, `7-Seg-PCB.pdf`), proposal, and fabricated board photos.
 2. **Voltage Regulator PCBs** (`voltage-regulators/`)
-   - Multiple regulated power-supply PCB iterations (`PCB 1`–`PCB 3`) with schematics, layouts, and soldered hardware tests.
+   - Multiple regulated power-supply PCB iterations (`PCB 1`-`PCB 3`) with schematics, layouts, and soldered hardware tests.
 3. **IR Sensor Module** (`ir-sensor/`)
    - Schematic and dual-view circuit designs for precision line-detection robotics.
 
